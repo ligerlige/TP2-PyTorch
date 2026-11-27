@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/
+.env
+*.pt
+*.pth
+*.ckpt
+images_generees/
+.tp2-*
+/TP2_Modeles_Generatifs_Complet.tmp
+/Modeles_generatifs_pytorch.ipynb
+/Modeles_generatifs_pytorch_avec_explications.ipynb
+/Part 2-*.pdf
